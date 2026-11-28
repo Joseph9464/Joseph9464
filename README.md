@@ -8,5 +8,7 @@
 | --- | --- |
 | [Large-Scale Optimization Algorithms for Machine Learning](https://github.com/Joseph9464/large-scale-optimization-ml) | Comparaison d’algorithmes accélérés, proximaux et stochastiques. Expériences quadratiques jusqu’à 100 000 variables sans matrice dense. |
 | [Robust Resource Allocation](https://github.com/Joseph9464/robust-resource-allocation) | Planification de ressources sur plusieurs périodes sous demande incertaine. Comparaison de modèles déterministes, robustes et stochastiques avec Pyomo et HiGHS. |
+| [AeroOpt-AI](https://github.com/Joseph9464/AeroOpt-AI) | Planification de la maintenance aéronautique en combinant prévision de la durée de vie restante et optimisation robuste. |
+| [SmartRoute AI](https://github.com/Joseph9464/smartroute-ai) | Optimisation de tournées de livraison avec OR-Tools et estimation des temps de trajet par apprentissage automatique. |
 
-Les deux projets contiennent le code Python, des tests, les résultats expérimentaux et un rapport scientifique.
+Les deux premiers projets contiennent le code Python, des tests, les résultats expérimentaux et un rapport scientifique.
